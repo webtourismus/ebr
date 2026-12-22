@@ -1,5 +1,12 @@
 # CHANGES
 
+##### 2026-12-22 1.7.19
+
+- BUGFIX: ebr_accommodation_seekda, ebr_accommodation_externaluri: A request
+  for a path like `/tel:0043...` (bots resolving a `tel:` link as a relative
+  path) caused a server error (500) instead of "page not found" (404). The
+  redirect subscribers now skip paths that are not routed.
+
 ##### 2026-11-26 1.7.18
 
 - BUGFIX: ebr_accommodation_seekda: `skd-room-view` / `skd-package-view` is

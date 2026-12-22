@@ -58,7 +58,9 @@ class RedirectBookNodeToKube implements EventSubscriberInterface {
 
     $path = $request->getPathInfo();
     $url = $this->pathValidator->getUrlIfValid($path);
-    if (!$url instanceof Url) {
+    // A path like "/tel:0043..." (a bot resolving a tel: link as a relative
+    // path) validates as an external URL, which has no route parameters.
+    if (!$url instanceof Url || !$url->isRouted()) {
       return;
     }
 
