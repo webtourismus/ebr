@@ -19,6 +19,7 @@ services:
 
   Drupal\ebr_accommodation_seekda\EventSubscriber\MigrationPackagePublishStatus: ~
   Drupal\ebr_accommodation_seekda\EventSubscriber\RedirectBookNodeToKube: ~
+  Drupal\ebr_accommodation_seekda\EventSubscriber\MigrationTrimTitle: ~
 
   # Backward-compatible aliases for the previous service IDs.
   seekda.service:

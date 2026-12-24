@@ -1,5 +1,12 @@
 # CHANGES
 
+##### 2026-12-24 1.7.20
+
+- BUGFIX: ebr_accommodation_seekda: Titles of rooms and packages are trimmed on
+  import. A title ending with a space (also a non-breaking space) in Seekda
+  showed up in the node title, schema.org and llms.txt. Takes effect with the
+  next import, no config change needed.
+
 ##### 2026-12-22 1.7.19
 
 - BUGFIX: ebr_accommodation_seekda, ebr_accommodation_externaluri: A request
